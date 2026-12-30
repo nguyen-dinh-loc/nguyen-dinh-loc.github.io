@@ -13,7 +13,9 @@ Outside of work, I like playing games, reading detective books, and listening to
 ## Experience Highlights
 
 - AI Leader at FPT Software, leading the AI Coding Agent for Android Automotive and building FAVE (FPT Automotive Virtual Engineer), an AI process platform for automotive development, since 12/2026.
-- AI Engineer at eUp, building AI features for Todaii Japanese, Mazii Dictionary, Mazii Speech, Mazii Foundation Model, and HeyChina AI.
+- Former AI Engineer, then AI Consultant at eUp, building AI for language learners:
+  - **Japanese:** personalized dictionary, news rewriting by level, text-to-speech, conversational AI, and a Japanese language model.
+  - **Chinese:** personalized AI characters.
 - Former AI Engineer at Panasonic R&D Center Vietnam, working on meeting transcription, translation, and note-generation workflows.
 - Former AI Engineer at Kaopiz Software, developing Japanese OCR and image-matching systems.
 - Research experience at BKAI in AI-assisted software engineering, requirements engineering, and debugging.
